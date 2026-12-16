@@ -1,0 +1,31 @@
+{
+  "board": {
+    "title": "오늘 예약",
+    "empty": "오늘 예약이 없어요"
+  },
+  "customer": {
+    "visits": "방문 {count}회",
+    "memo": "메모"
+  },
+  "booking": {
+    "new_title": "예약 등록",
+    "save": "등록",
+    "close": "닫기",
+    "save_anyway": "그래도 등록"
+  },
+  "package": {
+    "title": "패키지",
+    "remaining": "남은 회차 {count}회",
+    "default_hint": "기본 3회권으로 만들어져요. 회차는 바꿀 수 있어요."
+  },
+  "noshow": {
+    "badge": "예약 주의",
+    "warning": "노쇼 3회 고객입니다. 온라인 예약은 확인 대기로 들어옵니다.",
+    "count": "노쇼 {count}회",
+    "pending": "확인 대기"
+  },
+  "faq": {
+    "noshow_title": "예약하고 안 오면 어떻게 되나요?",
+    "noshow": "예약하고 연락 없이 세 번 오지 않으면 온라인 예약이 바로 확정되지 않아요. 병원에서 확인한 뒤 확정돼요."
+  }
+}

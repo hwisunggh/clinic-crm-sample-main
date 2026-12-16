@@ -1,0 +1,6 @@
+{
+  "name": "clinic-crm-sample",
+  "private": true,
+  "description": "클리닉CRM(가상) 실습용 샘플 저장소. 읽기 실습용이라 실행하지 않습니다.",
+  "type": "module"
+}
